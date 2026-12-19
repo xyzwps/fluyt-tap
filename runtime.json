@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0-rc3",
+  "assets": {
+    "windows": {
+      "url": "https://github.com/xyzwps/fluyt/releases/download/runtime-v0.5.0-rc3/fluyt-runtime-Setup-0.5.0-rc3-x64.exe",
+      "sha256": "dda9f028c0ae9961d4cf539eff40feb2d42ffb49e3e60b12c44e04de133e34dc",
+      "size": 121522145
+    },
+    "linux": {
+      "url": "https://github.com/xyzwps/fluyt/releases/download/runtime-v0.5.0-rc3/fluyt-runtime_0.5.0~rc3_amd64.deb",
+      "sha256": "06630eef9db63caeb4da8c17c9220aa31bf10a0ff2fa22a6ffd5382f62c92484",
+      "size": 97860016
+    }
+  }
+}

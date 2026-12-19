@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "fluyt-life-game",
+    "name": "Fluyt Life Game",
+    "description": "Life Game: Conway's Game of Life",
+    "version": "0.3.0",
+    "icon": "icons/fluyt-life-game.ico",
+    "url": "https://github.com/xyzwps/fluyt/releases/download/app-fluyt-life-game-v0.3.0/fluyt-life-game-0.3.0.fluyt",
+    "sha256": "57c5f546a10e0254de786621a751e3371aede5840b36a91a9b3f0b4375169527",
+    "size": 180794
+  },
+  {
+    "id": "fluyt-store",
+    "name": "Fluyt Store",
+    "description": "Store: install and manage Fluyt apps from the tap or from .fluyt files",
+    "version": "0.1.0",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "url": "https://github.com/xyzwps/fluyt/releases/download/app-fluyt-store-v0.1.0/fluyt-store-0.1.0.fluyt",
+    "sha256": "8d7b6a894533ae186c88402610578fc2b2cac95a7490caf6e6f48dfa1b1d5107",
+    "size": 161865
+  },
+  {
+    "id": "fluyt-svg-editor",
+    "name": "Fluyt SVG Editor",
+    "description": "SVG Editor: an SVG editing workbench",
+    "version": "0.3.0",
+    "icon": "icons/fluyt-svg-editor.ico",
+    "url": "https://github.com/xyzwps/fluyt/releases/download/app-fluyt-svg-editor-v0.3.0/fluyt-svg-editor-0.3.0.fluyt",
+    "sha256": "e8da5074ea7cce1d34211ab964138bc9c33c0c5faeb2190000121302668d2931",
+    "size": 307028
+  },
+  {
+    "id": "fluyt-wsld",
+    "name": "Fluyt Wsld",
+    "description": "WSLD: container and image views over wslc",
+    "version": "0.3.1",
+    "platforms": [
+      "windows"
+    ],
+    "icon": "icons/fluyt-wsld.ico",
+    "url": "https://github.com/xyzwps/fluyt/releases/download/app-fluyt-wsld-v0.3.1/fluyt-wsld-0.3.1.fluyt",
+    "sha256": "a2eadb37ed9a4146b891a40817d4f0e1bcafce0cc153098640b946db3bd168de",
+    "size": 241470
+  },
+  {
+    "id": "hello-world",
+    "name": "Hello World",
+    "description": "A minimal standard Electron app packaged by Fluyt",
+    "version": "0.1.0",
+    "icon": "icons/hello-world.ico",
+    "url": "https://github.com/xyzwps/fluyt/releases/download/app-hello-world-v0.1.0/hello-world-0.1.0.fluyt",
+    "sha256": "6778a6f6516cd96475c0be4a0222f4928ecd58da6d1182ad7ae28fcc65e757ed",
+    "size": 20326
+  }
+]
